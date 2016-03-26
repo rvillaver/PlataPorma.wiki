@@ -21,8 +21,8 @@ Shuffle the Political Issues and Candidate Cards into their respective piles. Gi
 
 ### Party Variant: 10+ Players
 1. It plays the same as the basic game except for a few things:
-* The voter draws 3 political issue cards and chooses to play 2. Players must address both issues.
-* The rest of the players only chose one candidate card and must declare to the other players their selection. Next they must convince someone else to be their running mate. If they are unable to get a partner, they are forced to use just one candidate. Players must do this selection as quick as possible.
+The voter draws 3 political issue cards and chooses to play 2. Players must address both issues.`
+The rest of the players only chose one candidate card and must declare to the other players their selection. Next they must convince someone else to be their running mate. If they are unable to get a partner, they are forced to use just one candidate. Players must do this selection as quick as possible.
 2.  Play goes as normal, except they now have 2 minutes per team, and both are making their presentation in tandem. Speaking and acting in character is highly recommended.
 3.  The voter chooses the winning pair, both players get a point each by giving them their Political Issue card. If a player was forced to use one candidate, they only get 1 point, represented by the Political Issue Card.
 
